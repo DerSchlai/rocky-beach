@@ -61,3 +61,13 @@ h2{font-size:clamp(24px,3vw,36px);line-height:1.15;letter-spacing:-.04em;overflo
 @media(min-width:1200px){.gcells{grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media(max-width:740px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.gcells{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.stats>.stat:first-child{grid-column:1/-1}#dailyView .stats>.stat:first-child{grid-column:auto}#dailyView .stats{grid-template-columns:repeat(2,minmax(0,1fr))}.tile .info{padding:12px}.tile .name{font-size:14px;min-height:4.2em}.tile .status{font-size:11px}.quickstatus{max-width:none}.quickrow{gap:8px}.quickrow .cover{width:40px}.tools select{flex:1 1 140px}.tools .btn{flex:1 1 140px}.gc{padding:10px;min-height:92px}}
 @media(max-width:350px){.grid{grid-template-columns:minmax(0,1fr)}.quickrow{flex-wrap:wrap}.quickstatus{flex:1 1 100%;text-align:left}.gcells{grid-template-columns:minmax(0,1fr)}.tile .name{min-height:0}.tabs{flex-wrap:wrap}}
+
+/* 2.4: six compact comparisons and a full-width story panel. */
+.gcells{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:741px){.gcells{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1200px){.gcells{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:350px){.gcells{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.gc-story{grid-column:1/-1;min-height:0;gap:8px}.gc-story .gl{font-size:11px;font-weight:750}.story-tags{display:flex;flex-wrap:wrap;gap:6px;min-width:0}.story-tag{display:inline-flex;align-items:center;padding:5px 9px;border-radius:6px;background:#111720;color:#d9e1eb;border:1px solid #ffffff25;font-size:12px;line-height:1.35;max-width:100%;overflow-wrap:anywhere;white-space:normal}.story-tag.hit{background:#204b39;color:#d4f7e3;border-color:#76b493}.story-note{font-size:11px;line-height:1.4;opacity:.8}.gc-story .gt{margin-top:0}.ghead{overflow-wrap:anywhere}.gc-story.unknown .story-tag{border-style:dashed}
+
+/* 2.5 – numeric direction and orange near matches. */
+.gc.near{background:#53331e;color:#ffe1bd;border-color:#b66d36}.gc .gv-direction{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0;font-variant-numeric:tabular-nums;font-size:17px;line-height:1.3}.gv-number{min-width:0;overflow-wrap:anywhere}.gdir{display:grid;place-items:center;flex:0 0 28px;width:28px;height:28px;font-size:25px;line-height:1;font-weight:800;border-radius:6px;background:#ffffff0b;color:inherit}.gc.near .gdir{background:#ffad5c22;color:#ffbe80}.gc.far .gdir{color:#dfe5f0}.gc.near .gt{color:#ffd4a7}

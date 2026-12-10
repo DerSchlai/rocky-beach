@@ -11,17 +11,24 @@ function save(){try{localStorage.setItem(KEY,JSON.stringify(store))}catch{}}
 const items=()=>(window.PUZZLE_DATA&&window.PUZZLE_DATA.items)||{},sched=()=>window.PUZZLE_SCHEDULE||{};
 const arr=v=>v==null||v===''?null:Array.isArray(v)?v.filter(Boolean):[v];
 function episode(n){const c=(window.RB_CATALOG?window.RB_CATALOG():[]).find(e=>e.n===n);if(!c)return null;const t=ymd(),rel=!c.announced&&!(c.date&&c.date>t),m=items()[n]||{};
- return{n,title:c.title,rel,year:m.year??(rel&&c.date?+c.date.slice(0,4):null),author:arr(m.author),type:arr(m.type),place:arr(m.place),crime:arr(m.crime),object:m.object||null,minutes:m.minutes??null,theme:arr(m.theme),characters:arr(m.characters),mystery:arr(m.mystery),illustrator:arr(m.illustrator),sources:arr(m.sources)}}
-const COLS=[{id:'n',label:'Folge',k:'num',get:e=>e.n,fmt:pad,near:10,w:['höher','tiefer']},
+ return{n,title:c.title,rel,year:m.year??(rel&&c.date?+c.date.slice(0,4):null),author:arr(m.author),type:arr(m.type),place:arr(m.place),crime:arr(m.crime),object:m.object||null,minutes:m.minutes??null,theme:arr(m.theme),characters:arr(m.characters),mystery:arr(m.mystery),illustrator:arr(m.illustrator),sources:arr(m.sources),titleMotif:arr(m.titleMotif),titleObject:arr(m.titleObject),titleWords:m.titleWords??null,storyElements:Array.isArray(m.storyElements)?m.storyElements:[]}}
+const COLS=[{id:'n',label:'Folge',k:'num',get:e=>e.n,fmt:pad,near:10,w:['höher','niedriger']},
 {id:'year',label:'Jahr',k:'num',get:e=>e.year,near:5,w:['später','früher']},
-{id:'author',label:'Autor/in',k:'set',get:e=>e.author},{id:'type',label:'Art des Falles',k:'set',get:e=>e.type},
-{id:'place',label:'Handlungsort',k:'set',get:e=>e.place},{id:'crime',label:'Verbrechen',k:'set',get:e=>e.crime},
 {id:'minutes',label:'Laufzeit',k:'num',get:e=>e.minutes,fmt:v=>v+' min',near:10,w:['länger','kürzer']},
-{id:'theme',label:'Themen',k:'set',get:e=>e.theme},{id:'characters',label:'Nebenfiguren',k:'set',get:e=>e.characters},{id:'mystery',label:'Mystery',k:'set',get:e=>e.mystery},{id:'illustrator',label:'Coverillustration',k:'set',get:e=>e.illustrator}];
+{id:'author',label:'Autor/in',k:'set',get:e=>e.author},
+{id:'illustrator',label:'Coverillustration',k:'set',get:e=>e.illustrator},
+{id:'titleWords',label:'Titelwörter',k:'num',get:e=>e.titleWords,near:1,w:['mehr','weniger']},
+{id:'story',label:'Zentrale Elemente der Story',k:'story',get:e=>e.storyElements}];
 const empty=v=>v==null||(Array.isArray(v)&&!v.length);
-function cell(c,g,s){const gv=c.get(g),sv=c.get(s),b={id:c.id,label:c.label,value:empty(gv)?'?':Array.isArray(gv)?gv.join(', '):c.fmt?c.fmt(gv):String(gv)};
+function storyCell(c,g,s){
+ const gv=c.get(g)||[],sv=c.get(s)||[], target=new Set(sv.map(t=>norm(t.label))), known=gv.length>0&&sv.length>0;
+ const tags=gv.map(t=>({...t,match:known?target.has(norm(t.label)):null})),hits=tags.filter(t=>t.match===true).length;
+ const exact=known&&hits===gv.length&&hits===target.size;
+ return {id:c.id,label:c.label,value:gv.length?gv.map(t=>t.label).join(', '):'?',tags,k:!known?'unknown':exact?'exact':hits?'near':'far',text:!known?'? Daten fehlen':exact?'✓ Gleiche erfasste Merkmale':hits?'≈ '+hits+' gemeinsame erfasste Merkmale':'– Kein erfasster Treffer'};
+}
+function cell(c,g,s){if(c.k==='story')return storyCell(c,g,s);const gv=c.get(g),sv=c.get(s),b={id:c.id,label:c.label,value:empty(gv)?'?':Array.isArray(gv)?gv.join(', '):c.fmt?c.fmt(gv):String(gv)};
  if(empty(gv)||empty(sv))return{...b,k:'unknown',text:'? unbekannt'};
- if(c.k==='num'){const d=sv-gv;if(!d)return{...b,k:'exact',text:'✓ gleich'};const nah=Math.abs(d)<=c.near;return{...b,k:nah?'near':'far',dir:d>0?'up':'down',text:(d>0?'▲ ':'▼ ')+c.w[d>0?0:1]+(nah?' · nah':'')}}
+ if(c.k==='num'){const d=sv-gv;if(!d)return{...b,k:'exact',text:'✓ gleich'};const nah=Math.abs(d)<=c.near;return{...b,k:nah?'near':'far',dir:d>0?'up':'down',text:c.w[d>0?0:1]+(nah?' · nah':'')}}
  const gs=new Set(gv.map(norm)),ss=new Set(sv.map(norm)),i=[...gs].filter(x=>ss.has(x)).length;
  if(i===gs.size&&i===ss.size)return{...b,k:'exact',text:'✓ gleich'};return i?{...b,k:'near',text:'≈ teilweise'}:{...b,k:'far',text:'✕ anders'}}
 const compare=(g,s)=>COLS.map(c=>cell(c,g,s));
@@ -56,11 +63,11 @@ function renderList(){R.list.replaceChildren();R.input.setAttribute('aria-expand
 function pick(e){V.pending=e.n;R.input.value=pad(e.n)+' · '+e.title;V.list=[];V.active=-1;renderList();R.go.disabled=false}
 function doSubmit(){if(V.pending==null)return;const r=submit(V.date,V.pending);V.msg=r.ok?'':r.msg;if(r.ok)V.anim=peek(V.date).guesses.length-1;V.pending=null;R.input.value='';R.go.disabled=true;V.list=[];renderList();update()}
 function boardRow(n,s,idx){const e=episode(n),row=h('div','grow'+(idx===V.anim?' new':'')),hd=h('div','ghead',pad(e.n)+' · '+e.title),grid=h('div','gcells');
- compare(e,s).forEach((c,i)=>{const d=h('div','gc '+c.k);d.style.setProperty('--i',i);d.setAttribute('aria-label',c.label+': '+c.value+', '+c.text);d.append(h('span','gl',c.label),h('strong','gv',c.value),h('span','gt',c.text));grid.append(d)});row.append(hd,grid);return row}
+ compare(e,s).forEach((c,i)=>{const d=h('div','gc '+c.k);d.style.setProperty('--i',i);d.setAttribute('aria-label',c.label+': '+c.value+', '+c.text);d.append(h('span','gl',c.label));if(c.id==='story'){d.classList.add('gc-story');if(c.tags.length){const tags=h('div','story-tags');c.tags.forEach(t=>{const chip=h('span','story-tag '+(t.match===true?'hit':t.match===false?'unmatched':'unverified'),(t.match===true?'✓ ':'')+t.label);chip.title='Quelle: '+t.origins.join(' und ');chip.setAttribute('aria-label',chip.textContent+' · '+t.origins.join(' und '));tags.append(chip)});d.append(tags)}else d.append(h('strong','gv','?'));d.append(h('span','story-note','Titel- und Handlungsmerkmale · Daten teilweise unvollständig'))}else if(c.dir){d.classList.add('gc-numeric');const value=h('strong','gv gv-direction',null,h('span','gv-number',c.value));const arrow=h('span','gdir',c.dir==='up'?'↑':'↓');arrow.setAttribute('aria-hidden','true');value.append(arrow);d.append(value)}else d.append(h('strong','gv',c.value));d.append(h('span','gt',c.text));grid.append(d)});row.append(hd,grid);return row}
 function update(){const d=V.date,g=peek(d),s=secretFor(d),ok=playable(d),fin=!!g.outcome,t=ymd();
  R.title.textContent=longDate(d)+(d===t?' · heute':'');R.counter.textContent=ok?'Versuch '+Math.min(g.guesses.length+(fin?0:1),MAX)+' von '+MAX:'';
- const hasData=Object.keys(items()).length>0;R.info.textContent=!hasData?'Die Rätseldaten sind noch nicht eingespielt. Sobald data/puzzle.js und data/schedule.js erzeugt sind, geht es los.':!ok?'Für diesen Tag liegt kein spielbares Rätsel vor.':fin?'':'Rate die geheime Folge. Grün: gleiche erfasste Merkmale · Gelb: Überschneidung oder nah · Grau: abweichend · ?: Daten fehlen. Inhaltsmerkmale sind redaktionelle, noch nicht vollständige Schlagwörter.';
- R.form.hidden=!ok||fin;R.msg.textContent=V.msg;R.board.replaceChildren(...(s?g.guesses.map((n,i)=>boardRow(n,s,i)):[]));
+ const hasData=Object.keys(items()).length>0;R.info.textContent=!hasData?'Die Rätseldaten sind noch nicht eingespielt. Sobald data/puzzle.js und data/schedule.js erzeugt sind, geht es los.':!ok?'Für diesen Tag liegt kein spielbares Rätsel vor.':fin?'':'Rate die geheime Folge. Grün: gleiche erfasste Merkmale · Orange: Überschneidung oder nah · Grau: abweichend · ?: Daten fehlen. ↑ Gesuchter Wert ist höher, ↓ niedriger. Nah: bis 10 Folgen, 5 Jahre, 10 Minuten oder 1 Titelwort Abstand. Story: Grün markiert gemeinsame erfasste Elemente. Fehlende Treffer sind bei unvollständigen Daten kein sicherer Ausschluss. Titelmerkmale sind keine bestätigten Handlungs- oder Covermerkmale. Neuester Tipp zuerst.';
+ R.form.hidden=!ok||fin;R.msg.textContent=V.msg;R.board.replaceChildren(...(s?g.guesses.map((n,i)=>boardRow(n,s,i)).reverse():[]));
  R.hints.replaceChildren();if(ok&&s)HINT_AT.forEach((at,i)=>{if(g.hints[i])R.hints.append(h('p','hint','Hinweis '+(i+1)+': '+hintText(s,i)));else if(!fin){const b=h('button','btn','Hinweis '+(i+1)+(g.guesses.length>=at?' anzeigen':' (ab '+at+' Versuchen)'));b.disabled=g.guesses.length<at;b.onclick=()=>{hint(d,i);update()};R.hints.append(b)}});
  R.result.replaceChildren();if(fin&&s){const w=g.outcome==='won',box=h('div','result '+(w?'won':'lost'));box.append(h('h3',null,w?'Gelöst in '+g.guesses.length+' von '+MAX+' Versuchen!':'Leider nicht gelöst. Die Lösung:'));
  const cv=h('div','rescover');if(window.RB_COVER)cv.append(window.RB_COVER(s,false));box.append(cv,h('div','restitle',pad(s.n)+' · '+s.title),h('div','resmeta',[s.year,(s.author||[]).join(' & ')].filter(Boolean).join(' · ')));if(s.sources){const links=h('div','quickhint','Quellen zur Handlung: ');s.sources.forEach((url,i)=>{const a=h('a',null,(i?' · ':'')+'Quelle '+(i+1));a.href=url;a.target='_blank';a.rel='noopener noreferrer';links.append(a)});box.append(links)}R.result.append(box)}
@@ -74,7 +81,7 @@ function mount(){const root=document.getElementById('dailyView');if(!root)return
  R.form=h('div','dform',null,h('div','dbar',null,R.input,R.go),R.list);R.board=h('div','gboard');R.hints=h('div','dhints');R.result=h('div');R.stats=h('div','stats');R.filters=h('div','filters');R.arch=h('div','alist');
  R.input.oninput=()=>{V.pending=null;R.go.disabled=true;V.list=matches(R.input.value);V.active=V.list.length?0:-1;renderList()};
  R.input.onkeydown=ev=>{if(ev.key==='ArrowDown'&&V.list.length){ev.preventDefault();V.active=(V.active+1)%V.list.length;renderList()}else if(ev.key==='ArrowUp'&&V.list.length){ev.preventDefault();V.active=(V.active-1+V.list.length)%V.list.length;renderList()}else if(ev.key==='Escape'){V.list=[];renderList()}else if(ev.key==='Enter'){ev.preventDefault();if(V.pending!=null)doSubmit();else if(V.list[V.active])pick(V.list[V.active])}};
- root.append(h('section','daily',null,h('div','small','Fall des Tages'),R.title,R.counter,R.info,R.form,R.msg,R.board,R.hints,R.result),h('section',null,null,h('div','small','Bilanz'),h('h2',null,'Deine Statistik'),R.stats),h('section',null,null,h('div','small','Archiv · letzte '+ARCH+' Tage'),h('h2',null,'Frühere Fälle'),R.filters,R.arch));
+ root.append(h('section','daily',null,h('div','small','Classic Spotle · Fall des Tages'),R.title,R.counter,R.info,R.form,R.msg,R.board,R.hints,R.result),h('section',null,null,h('div','small','Bilanz'),h('h2',null,'Deine Statistik'),R.stats),h('section',null,null,h('div','small','Archiv · letzte '+ARCH+' Tage'),h('h2',null,'Frühere Fälle'),R.filters,R.arch));
  const tc=document.getElementById('tabCollection'),td=document.getElementById('tabDaily'),col=document.getElementById('collectionView');
  function show(v){const d=v==='daily';col.hidden=d;root.hidden=!d;tc.setAttribute('aria-pressed',String(!d));td.setAttribute('aria-pressed',String(d));try{history.replaceState(null,'',d?'#fall':location.pathname+location.search)}catch{}if(d)update()}
  tc.onclick=()=>show('collection');td.onclick=()=>show('daily');if(location.hash==='#fall')show('daily');else update();

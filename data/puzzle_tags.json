@@ -27,6 +27,66 @@
     ],
     "illustrator": [
       "Aiga Rasch"
+    ],
+    "titleMotif": [
+      "Tier"
+    ],
+    "titleObject": [
+      "Papagei"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Suchrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Schatzsuche",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Diebstahl",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Tier",
+        "origins": [
+          "Handlung",
+          "Titel"
+        ]
+      },
+      {
+        "label": "Kunst",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Geheimbotschaften",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Papagei",
+        "origins": [
+          "Handlung",
+          "Titel"
+        ]
+      },
+      {
+        "label": "Wohnhaus",
+        "origins": [
+          "Handlung"
+        ]
+      }
     ]
   },
   "2": {
@@ -56,6 +116,89 @@
     ],
     "illustrator": [
       "Aiga Rasch"
+    ],
+    "titleMotif": [
+      "Geist / Spuk",
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Schatzsuche",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Suchrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Geschichte",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Seefahrt",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Geheimbotschaften",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Brief",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Seemannsaufzeichnungen",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "See",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Insel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Verlassene Siedlung",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
     ]
   },
   "3": {
@@ -84,6 +227,76 @@
     ],
     "illustrator": [
       "Aiga Rasch"
+    ],
+    "titleMotif": [
+      "Tier"
+    ],
+    "titleObject": [
+      "Hund"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Spukrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Suchrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Diebstahl",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Kunst",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Übernatürliches",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Gläserne Hundefigur",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Wohnhaus",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Hund",
+        "origins": [
+          "Titel"
+        ]
+      }
     ]
   },
   "4": {
@@ -106,6 +319,58 @@
     "object": "Stoffkatze",
     "sources": [
       "https://www.dreifragezeichen.de/produktwelt/details/und-die-schwarze-katze"
+    ],
+    "titleMotif": [
+      "Tier"
+    ],
+    "titleObject": [
+      "Katze"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Suchrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Diebstahl",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Zirkus",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Stoffkatze",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Jahrmarkt",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Katze",
+        "origins": [
+          "Titel"
+        ]
+      }
     ]
   },
   "5": {
@@ -124,6 +389,65 @@
     "object": "Gipsköpfe",
     "sources": [
       "https://www.dreifragezeichen.de/produktwelt/details/und-der-fluch-des-rubins"
+    ],
+    "titleMotif": [
+      "Fluch / Magie",
+      "Wertgegenstand / Schatz"
+    ],
+    "titleObject": [
+      "Rubin"
+    ],
+    "titleWords": 5,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Suchrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Schatzsuche",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Erbschaft",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Geheimbotschaften",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Gipsköpfe",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Fluch / Magie",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Wertgegenstand / Schatz",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Rubin",
+        "origins": [
+          "Titel"
+        ]
+      }
     ]
   },
   "6": {
@@ -153,6 +477,90 @@
     "object": "Koffer und Totenkopf",
     "sources": [
       "https://www.dreifragezeichen.de/produktwelt/details/und-der-sprechende-totenkopf"
+    ],
+    "titleMotif": [
+      "Tod / Grab",
+      "Ungewöhnliches Phänomen"
+    ],
+    "titleObject": [
+      "Totenkopf"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Spukrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Suchrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Raub",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Zauberei",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Übernatürliches",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Geheimbotschaften",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Sprechender Gegenstand",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Koffer",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Totenkopf",
+        "origins": [
+          "Handlung",
+          "Titel"
+        ]
+      },
+      {
+        "label": "Versteigerung",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Tod / Grab",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      }
     ]
   },
   "7": {
@@ -174,6 +582,65 @@
     "object": "Drache",
     "sources": [
       "https://www.dreifragezeichen.de/produktwelt/details/und-der-unheimliche-drache"
+    ],
+    "titleMotif": [
+      "Fabelwesen / Monster"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Suchrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Spukrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Tier",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Übernatürliches",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Fabelwesen / Monster",
+        "origins": [
+          "Handlung",
+          "Titel"
+        ]
+      },
+      {
+        "label": "Drache",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Küste",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Höhle",
+        "origins": [
+          "Handlung"
+        ]
+      }
     ]
   },
   "8": {
@@ -200,6 +667,59 @@
     "object": "Perlenkette",
     "sources": [
       "https://www.dreifragezeichen.de/produktwelt/details/und-der-grune-geist"
+    ],
+    "titleMotif": [
+      "Geist / Spuk"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Spukrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Entführung",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Schmuck",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Übernatürliches",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Handlung",
+          "Titel"
+        ]
+      },
+      {
+        "label": "Perlenkette",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Wohnhaus",
+        "origins": [
+          "Handlung"
+        ]
+      }
     ]
   },
   "9": {
@@ -219,6 +739,52 @@
     "object": "Ölgemälde",
     "sources": [
       "https://www.dreifragezeichen.de/produktwelt/details/und-die-ratselhaften-bilder"
+    ],
+    "titleMotif": [
+      "Kunst / Musik"
+    ],
+    "titleObject": [
+      "Bilder"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Suchrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Kunst",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Erbschaft",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Ölgemälde",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Kunst / Musik",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Bilder",
+        "origins": [
+          "Titel"
+        ]
+      }
     ]
   },
   "10": {
@@ -243,7 +809,83 @@
     ],
     "object": "Mumie",
     "sources": [
-      "https://www.dreifragezeichen.de/produktwelt/details/und-die-flusternde-mumie"
+      "https://www.dreifragezeichen.de/produktwelt/details/und-die-flusternde-mumie",
+      "https://diedreifragezeichen.fandom.com/wiki/Die_flüsternde_Mumie"
+    ],
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "titleMotif": [
+      "Tod / Grab",
+      "Ungewöhnliches Phänomen"
+    ],
+    "titleObject": [
+      "Mumie"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Spukrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Diebstahl",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Archäologie",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Übernatürliches",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Tier",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Fluch",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Sprechender Gegenstand",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Mumie",
+        "origins": [
+          "Handlung",
+          "Titel"
+        ]
+      },
+      {
+        "label": "Tod / Grab",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      }
     ]
   },
   "11": {
@@ -267,7 +909,59 @@
     ],
     "sources": [
       "https://www.dreifragezeichen.de/produktwelt/details/und-das-gespensterschloss",
-      "https://www.dreifragezeichen.de/header-und-footer/news/die-horbucher-des-sprecher-spezials-sind-da"
+      "https://www.dreifragezeichen.de/header-und-footer/news/die-horbucher-des-sprecher-spezials-sind-da",
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "titleMotif": [
+      "Geist / Spuk",
+      "Gebäude / Raum"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Spukrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Übernatürliches",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Film",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Handlung",
+          "Titel"
+        ]
+      },
+      {
+        "label": "Schloss",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      }
     ]
   },
   "12": {
@@ -291,6 +985,6287 @@
     "object": "Wecker",
     "sources": [
       "https://www.dreifragezeichen.de/produktwelt/details/und-der-seltsame-wecker-2"
+    ],
+    "titleMotif": [
+      "Technik / Kommunikation"
+    ],
+    "titleObject": [
+      "Wecker"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Suchrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Raub",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Kunst",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Technik",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Wecker",
+        "origins": [
+          "Handlung",
+          "Titel"
+        ]
+      },
+      {
+        "label": "Schrottplatz",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Technik / Kommunikation",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "13": {
+    "type": [
+      "Schatzsuche"
+    ],
+    "place": [
+      "Landsitz"
+    ],
+    "theme": [
+      "Geschichte",
+      "Schatzsuche"
+    ],
+    "characters": [
+      "Tante Mathilda",
+      "Skinny Norris",
+      "Kommissar Reynolds",
+      "Morton"
+    ],
+    "mystery": [
+      "Spuk"
+    ],
+    "object": "Vergrabener Schatz",
+    "sources": [
+      "https://www.dreifragezeichen.de/produktwelt/details/und-der-lachende-schatten-1"
+    ],
+    "titleMotif": [
+      "Ungewöhnliches Phänomen"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Schatzsuche",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Geschichte",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Vergrabener Schatz",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Landsitz",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "14": {
+    "type": [
+      "Spukrätsel",
+      "Suchrätsel"
+    ],
+    "place": [
+      "Gasthof",
+      "Gebirge"
+    ],
+    "theme": [
+      "Übernatürliches",
+      "Geld"
+    ],
+    "mystery": [
+      "Monster"
+    ],
+    "object": "Schlüssel",
+    "characters": [
+      "Patrick"
+    ],
+    "sources": [
+      "https://www.dreifragezeichen.de/produktwelt/details/und-das-bergmonster",
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "titleMotif": [
+      "Fabelwesen / Monster",
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Spukrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Suchrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Übernatürliches",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Geld",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Fabelwesen / Monster",
+        "origins": [
+          "Handlung",
+          "Titel"
+        ]
+      },
+      {
+        "label": "Schlüssel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Gasthof",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Gebirge",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "15": {
+    "type": [
+      "Kriminalfall"
+    ],
+    "place": [
+      "Tierpark"
+    ],
+    "crime": [
+      "Schmuggel"
+    ],
+    "theme": [
+      "Tiere",
+      "Edelsteine"
+    ],
+    "characters": [
+      "Tante Mathilda",
+      "Onkel Titus",
+      "Morton"
+    ],
+    "object": "Diamanten",
+    "sources": [
+      "https://www.dreifragezeichen.de/produktwelt/details/und-der-rasende-lowe"
+    ],
+    "titleMotif": [
+      "Tier"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Kriminalfall",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Schmuggel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Tier",
+        "origins": [
+          "Handlung",
+          "Titel"
+        ]
+      },
+      {
+        "label": "Edelsteine",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Diamanten",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Tierpark",
+        "origins": [
+          "Handlung"
+        ]
+      }
+    ]
+  },
+  "16": {
+    "type": [
+      "Spukrätsel",
+      "Kriminalfall"
+    ],
+    "place": [
+      "Wohnhaus"
+    ],
+    "crime": [
+      "Entführung",
+      "Körperverletzung"
+    ],
+    "theme": [
+      "Politik",
+      "Übernatürliches"
+    ],
+    "mystery": [
+      "Spuk"
+    ],
+    "object": "Spiegel",
+    "sources": [
+      "https://www.dreifragezeichen.de/produktwelt/details/und-der-zauberspiegel"
+    ],
+    "titleMotif": [
+      "Fluch / Magie",
+      "Ungewöhnliches Phänomen"
+    ],
+    "titleObject": [
+      "Spiegel"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Spukrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Kriminalfall",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Entführung",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Körperverletzung",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Politik",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Übernatürliches",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Spiegel",
+        "origins": [
+          "Handlung",
+          "Titel"
+        ]
+      },
+      {
+        "label": "Wohnhaus",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Fluch / Magie",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "17": {
+    "type": [
+      "Suchrätsel"
+    ],
+    "theme": [
+      "Erbschaft",
+      "Geheimbotschaften"
+    ],
+    "characters": [
+      "Skinny Norris",
+      "Kommissar Reynolds"
+    ],
+    "object": "Testament",
+    "sources": [
+      "https://www.dreifragezeichen.de/produktwelt/details/und-die-gefahrliche-erbschaft-1"
+    ],
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Suchrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Erbschaft",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Geheimbotschaften",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Testament",
+        "origins": [
+          "Handlung"
+        ]
+      }
+    ]
+  },
+  "18": {
+    "type": [
+      "Kriminalfall",
+      "Schatzsuche"
+    ],
+    "place": [
+      "Insel",
+      "Filmset"
+    ],
+    "crime": [
+      "Diebstahl",
+      "Sabotage"
+    ],
+    "theme": [
+      "Film",
+      "Seefahrt"
+    ],
+    "mystery": [
+      "Geister"
+    ],
+    "object": "Piratenschatz",
+    "sources": [
+      "https://www.dreifragezeichen.de/produktwelt/details/und-die-geisterinsel-1"
+    ],
+    "titleMotif": [
+      "Geist / Spuk",
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Kriminalfall",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Schatzsuche",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Diebstahl",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Sabotage",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Film",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Seefahrt",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Handlung",
+          "Titel"
+        ]
+      },
+      {
+        "label": "Piratenschatz",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Insel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Filmset",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "19": {
+    "type": [
+      "Spukrätsel"
+    ],
+    "place": [
+      "Ranch",
+      "Höhle",
+      "Gebirge"
+    ],
+    "theme": [
+      "Übernatürliches",
+      "Legenden"
+    ],
+    "mystery": [
+      "Geister"
+    ],
+    "object": "Stein",
+    "sources": [
+      "https://www.dreifragezeichen.de/produktwelt/details/und-der-teufelsberg"
+    ],
+    "titleMotif": [
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Spukrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Übernatürliches",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Legenden",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Stein",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Ranch",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Höhle",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Gebirge",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "20": {
+    "type": [
+      "Spukrätsel",
+      "Suchrätsel"
+    ],
+    "place": [
+      "Wohnhaus"
+    ],
+    "theme": [
+      "Übernatürliches",
+      "Geheimbotschaften"
+    ],
+    "characters": [
+      "Kommissar Reynolds",
+      "Tante Mathilda",
+      "Morton"
+    ],
+    "mystery": [
+      "Spuk"
+    ],
+    "object": "Doppelköpfiger Adler",
+    "sources": [
+      "https://www.dreifragezeichen.de/produktwelt/details/und-die-flammende-spur"
+    ],
+    "titleMotif": [
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Spukrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Suchrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Übernatürliches",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Geheimbotschaften",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Doppelköpfiger Adler",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Wohnhaus",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "21": {
+    "type": [
+      "Kriminalfall",
+      "Spukrätsel"
+    ],
+    "crime": [
+      "Diebstahl"
+    ],
+    "theme": [
+      "Übernatürliches"
+    ],
+    "mystery": [
+      "Dämon"
+    ],
+    "object": "Bordkoffer",
+    "sources": [
+      "https://www.dreifragezeichen.de/produktwelt/details/und-der-tanzende-teufel"
+    ],
+    "titleMotif": [
+      "Fluch / Magie"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Kriminalfall",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Spukrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Diebstahl",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Übernatürliches",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Dämon",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Bordkoffer",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Fluch / Magie",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "22": {
+    "type": [
+      "Kriminalfall",
+      "Spukrätsel"
+    ],
+    "place": [
+      "Ausstellung"
+    ],
+    "crime": [
+      "Diebstahl",
+      "Raub"
+    ],
+    "theme": [
+      "Kunst",
+      "Übernatürliches"
+    ],
+    "mystery": [
+      "Fabelwesen"
+    ],
+    "object": "Juwelengürtel",
+    "sources": [
+      "https://www.dreifragezeichen.de/produktwelt/details/und-der-verschwundene-schatz"
+    ],
+    "titleMotif": [
+      "Wertgegenstand / Schatz"
+    ],
+    "titleObject": [
+      "Schatz"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Kriminalfall",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Spukrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Diebstahl",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Raub",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Kunst",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Übernatürliches",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Fabelwesen / Monster",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Juwelengürtel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Ausstellung",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Wertgegenstand / Schatz",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Schatz",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "23": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Wertgegenstand / Schatz"
+    ],
+    "titleObject": [
+      "Schwert"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Wertgegenstand / Schatz",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Schwert",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "25": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Tier",
+      "Ungewöhnliches Phänomen"
+    ],
+    "titleObject": [
+      "Schlange"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Schlange",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "74": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Wertgegenstand / Schatz"
+    ],
+    "titleObject": [
+      "Schwert"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Wertgegenstand / Schatz",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Schwert",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "75": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Tier"
+    ],
+    "titleObject": [
+      "Rabe"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Rabe",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "71": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Fahrzeug / Reise",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fahrzeug / Reise",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "60": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Sport / Spiel"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 1,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Sport / Spiel",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "72": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 2,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": []
+  },
+  "85": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Gebäude / Raum"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 1,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "63": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Sport / Spiel",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 1,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Sport / Spiel",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "54": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": []
+  },
+  "67": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Tod / Grab"
+    ],
+    "titleObject": [
+      "Särge"
+    ],
+    "titleWords": 5,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tod / Grab",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Sarg",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "80": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "UFO",
+      "Technik / Kommunikation"
+    ],
+    "titleObject": [
+      "UFO"
+    ],
+    "titleWords": 2,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "UFO",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Technik / Kommunikation",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "64": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Geist / Spuk",
+      "Gebäude / Raum"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 1,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "55": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Sport / Spiel",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 2,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Sport / Spiel",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "59": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Wasser"
+    ],
+    "titleWords": 2,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Wasser",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "79": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Fluch / Magie"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fluch / Magie",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "83": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Natur / Landschaft",
+      "Fahrzeug / Reise"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Fahrzeug / Reise",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "84": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Fluch / Magie",
+      "Kunst / Musik"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fluch / Magie",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Kunst / Musik",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "86": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": []
+  },
+  "77": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Sport / Spiel"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 1,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Sport / Spiel",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "73": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Geist / Spuk"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 1,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "68": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch",
+      "https://www.dreifragezeichen.de/produktwelt/details/und-der-schatz-im-bergsee"
+    ],
+    "type": [
+      "Suchrätsel"
+    ],
+    "place": [
+      "Gebirge",
+      "See"
+    ],
+    "theme": [
+      "Flugzeugabsturz",
+      "Spionage"
+    ],
+    "object": "Flugzeugwrack und U-Boot",
+    "titleMotif": [
+      "Natur / Landschaft",
+      "Wertgegenstand / Schatz"
+    ],
+    "titleObject": [
+      "Schatz"
+    ],
+    "titleWords": 5,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Suchrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Flugzeugabsturz",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Spionage",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Flugzeugwrack",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "U-Boot",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Gebirge",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "See",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Wertgegenstand / Schatz",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Schatz",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "70": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": []
+  },
+  "62": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Geist / Spuk",
+      "Gebäude / Raum"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "69": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 2,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": []
+  },
+  "76": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Ungewöhnliches Phänomen"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "57": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Gebäude / Raum"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 2,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "89": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 2,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": []
+  },
+  "88": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch",
+      "https://diedreifragezeichen.fandom.com/wiki/Vampir_im_Internet"
+    ],
+    "theme": [
+      "Computer",
+      "Geheimbotschaften"
+    ],
+    "mystery": [
+      "Vampire"
+    ],
+    "object": "Computerspiel",
+    "titleMotif": [
+      "Vampir / Untoter",
+      "Technik / Kommunikation"
+    ],
+    "titleObject": [
+      "Internet"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Computer",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Geheimbotschaften",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Vampir / Untoter",
+        "origins": [
+          "Handlung",
+          "Titel"
+        ]
+      },
+      {
+        "label": "Computerspiel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Technik / Kommunikation",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Internet",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "81": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Sport / Spiel"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 2,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Sport / Spiel",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "87": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Tier"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 1,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "56": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Technik / Kommunikation"
+    ],
+    "titleObject": [
+      "Computer-Viren"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Technik / Kommunikation",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Computer-Viren",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "50": {
+    "illustrator": [
+      "Aiga Rasch"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Kategorie:Aiga_Rasch"
+    ],
+    "titleMotif": [
+      "Kunst / Musik",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Kunst / Musik",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "93": {
+    "illustrator": [
+      "Silvia Christoph"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Das_Geisterschiff"
+    ],
+    "place": [
+      "Insel",
+      "Küste"
+    ],
+    "theme": [
+      "Seefahrt"
+    ],
+    "object": "Jacht",
+    "titleMotif": [
+      "Geist / Spuk",
+      "Fahrzeug / Reise"
+    ],
+    "titleObject": [
+      "Schiff"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Seefahrt",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Jacht",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Insel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Küste",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Fahrzeug / Reise",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Schiff",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "137": {
+    "illustrator": [
+      "Silvia Christoph"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Pfad_der_Angst"
+    ],
+    "type": [
+      "Suchrätsel"
+    ],
+    "crime": [
+      "Diebstahl"
+    ],
+    "theme": [
+      "Wissenschaft",
+      "Geheimbotschaften"
+    ],
+    "object": "Erfindung",
+    "titleMotif": [
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Suchrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Diebstahl",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Wissenschaft",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Geheimbotschaften",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Erfindung",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "163": {
+    "illustrator": [
+      "Silvia Christoph"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Der_verschollene_Pilot",
+      "https://www.dreifragezeichen.de/produktwelt/details/und-der-verschollene-pilot"
+    ],
+    "type": [
+      "Suchrätsel"
+    ],
+    "place": [
+      "Gebirge"
+    ],
+    "theme": [
+      "Flugzeugabsturz"
+    ],
+    "object": "Flugzeugwrack",
+    "titleMotif": [
+      "Fahrzeug / Reise",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Suchrätsel",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Flugzeugabsturz",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Flugzeugwrack",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Gebirge",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Fahrzeug / Reise",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "190": {
+    "illustrator": [
+      "Silvia Christoph"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Die_Kammer_der_Rätsel"
+    ],
+    "titleMotif": [
+      "Gebäude / Raum"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 5,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "195": {
+    "illustrator": [
+      "Silvia Christoph"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Im_Reich_der_Ungeheuer"
+    ],
+    "place": [
+      "Gebirge"
+    ],
+    "mystery": [
+      "Monster"
+    ],
+    "titleMotif": [
+      "Fabelwesen / Monster"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fabelwesen / Monster",
+        "origins": [
+          "Handlung",
+          "Titel"
+        ]
+      },
+      {
+        "label": "Gebirge",
+        "origins": [
+          "Handlung"
+        ]
+      }
+    ]
+  },
+  "197": {
+    "illustrator": [
+      "Silvia Christoph"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Im_Auge_des_Sturms"
+    ],
+    "titleMotif": [
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "210": {
+    "illustrator": [
+      "Silvia Christoph"
+    ],
+    "sources": [
+      "https://diedreifragezeichen.fandom.com/wiki/Die_schweigende_Grotte"
+    ],
+    "place": [
+      "Höhle"
+    ],
+    "theme": [
+      "Tiere"
+    ],
+    "object": "Fisch",
+    "titleMotif": [
+      "Ungewöhnliches Phänomen",
+      "Natur / Landschaft",
+      "Gebäude / Raum"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tier",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Fisch",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Höhle",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "48": {
+    "type": [
+      "Vermisstenfall"
+    ],
+    "place": [
+      "Gebirge",
+      "Tal"
+    ],
+    "theme": [
+      "Flugzeugabsturz"
+    ],
+    "characters": [
+      "Bobs Vater"
+    ],
+    "sources": [
+      "https://www.3fragezeichen.de/folgendb.php?nr=48"
+    ],
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Fässer"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Vermisstenfall",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Flugzeugabsturz",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Gebirge",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Tal",
+        "origins": [
+          "Handlung"
+        ]
+      },
+      {
+        "label": "Fässer",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "24": {
+    "titleMotif": [
+      "Tier"
+    ],
+    "titleObject": [
+      "Spinne"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Spinne",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "26": {
+    "titleMotif": [
+      "Natur / Landschaft",
+      "Gebäude / Raum",
+      "Wertgegenstand / Schatz"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Wertgegenstand / Schatz",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "27": {
+    "titleMotif": [
+      "Fluch / Magie"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fluch / Magie",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "28": {
+    "titleMotif": [
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "29": {
+    "titleMotif": [
+      "Kunst / Musik"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 2,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Kunst / Musik",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "30": {
+    "titleMotif": [
+      "Tier",
+      "Natur / Landschaft",
+      "Fahrzeug / Reise"
+    ],
+    "titleObject": [
+      "Hai"
+    ],
+    "titleWords": 5,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Fahrzeug / Reise",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Hai",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "31": {
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": []
+  },
+  "32": {
+    "titleMotif": [
+      "Fabelwesen / Monster"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fabelwesen / Monster",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "33": {
+    "titleMotif": [
+      "Gebäude / Raum"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "34": {
+    "titleMotif": [
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "35": {
+    "titleMotif": [
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "36": {
+    "titleMotif": [
+      "Tier"
+    ],
+    "titleObject": [
+      "Wal"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Wal",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "37": {
+    "titleMotif": [
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "38": {
+    "titleMotif": [
+      "Ungewöhnliches Phänomen"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "39": {
+    "titleMotif": [
+      "Tier"
+    ],
+    "titleObject": [
+      "Vögel"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Vogel",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "40": {
+    "titleMotif": [
+      "Fahrzeug / Reise",
+      "Technik / Kommunikation"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fahrzeug / Reise",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Technik / Kommunikation",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "41": {
+    "titleMotif": [
+      "Natur / Landschaft",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 5,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "42": {
+    "titleMotif": [
+      "Tod / Grab",
+      "Ungewöhnliches Phänomen"
+    ],
+    "titleObject": [
+      "Sarg"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tod / Grab",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Sarg",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "43": {
+    "titleMotif": [
+      "Fabelwesen / Monster"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fabelwesen / Monster",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "44": {
+    "titleMotif": [
+      "Sport / Spiel"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Sport / Spiel",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "45": {
+    "titleMotif": [
+      "Wertgegenstand / Schatz"
+    ],
+    "titleObject": [
+      "Gold"
+    ],
+    "titleWords": 5,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Wertgegenstand / Schatz",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Gold",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "46": {
+    "titleMotif": [
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "47": {
+    "titleMotif": [
+      "Tier"
+    ],
+    "titleObject": [
+      "Gockel"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Gockel",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "49": {
+    "titleMotif": [
+      "Kunst / Musik",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Comics"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Kunst / Musik",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Comics",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "51": {
+    "titleMotif": [
+      "Sport / Spiel"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Sport / Spiel",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "52": {
+    "titleMotif": [
+      "Kunst / Musik"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Kunst / Musik",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "53": {
+    "titleMotif": [
+      "Fahrzeug / Reise",
+      "Technik / Kommunikation"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fahrzeug / Reise",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Technik / Kommunikation",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "58": {
+    "titleMotif": [
+      "Kunst / Musik",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Kunst / Musik",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "61": {
+    "titleMotif": [
+      "Tier"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 5,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "65": {
+    "titleMotif": [
+      "Wertgegenstand / Schatz"
+    ],
+    "titleObject": [
+      "Diamanten"
+    ],
+    "titleWords": 1,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Wertgegenstand / Schatz",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Diamanten",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "66": {
+    "titleMotif": [
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "78": {
+    "titleMotif": [
+      "Tod / Grab"
+    ],
+    "titleObject": [
+      "Grab"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tod / Grab",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Grab",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "82": {
+    "titleMotif": [
+      "Fluch / Magie"
+    ],
+    "titleObject": [
+      "Karten"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fluch / Magie",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Karten",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "90": {
+    "titleMotif": [
+      "Fluch / Magie"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 2,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fluch / Magie",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "91": {
+    "titleMotif": [
+      "Gebäude / Raum"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "92": {
+    "titleMotif": [
+      "Fahrzeug / Reise"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 1,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fahrzeug / Reise",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "94": {
+    "titleMotif": [
+      "Fabelwesen / Monster"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fabelwesen / Monster",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "95": {
+    "titleMotif": [
+      "Geist / Spuk"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "96": {
+    "titleMotif": [
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "97": {
+    "titleMotif": [
+      "Tier"
+    ],
+    "titleObject": [
+      "Insekt / Stachel"
+    ],
+    "titleWords": 1,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Insekt",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Stachel",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "98": {
+    "titleMotif": [
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "99": {
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 1,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": []
+  },
+  "100": {
+    "titleMotif": [
+      "Tod / Grab",
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 1,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tod / Grab",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "101": {
+    "titleMotif": [
+      "Fluch / Magie",
+      "Ungewöhnliches Phänomen",
+      "Technik / Kommunikation"
+    ],
+    "titleObject": [
+      "Handy"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fluch / Magie",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Technik / Kommunikation",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Handy",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "102": {
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 2,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": []
+  },
+  "103": {
+    "titleMotif": [
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "104": {
+    "titleMotif": [
+      "Technik / Kommunikation"
+    ],
+    "titleObject": [
+      "E-Mail / Gift"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Technik / Kommunikation",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "E-Mail",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Gift",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "105": {
+    "titleMotif": [
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 2,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "106": {
+    "titleMotif": [
+      "Ungewöhnliches Phänomen",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "107": {
+    "titleMotif": [
+      "Wertgegenstand / Schatz",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 5,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Wertgegenstand / Schatz",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "108": {
+    "titleMotif": [
+      "Gebäude / Raum"
+    ],
+    "titleObject": [
+      "Tore"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Tore",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "109": {
+    "titleMotif": [
+      "Sport / Spiel"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 2,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Sport / Spiel",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "110": {
+    "titleMotif": [
+      "Gebäude / Raum"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "111": {
+    "titleMotif": [
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "112": {
+    "titleMotif": [
+      "Fluch / Magie",
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fluch / Magie",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "113": {
+    "titleMotif": [
+      "Fabelwesen / Monster"
+    ],
+    "titleObject": [
+      "Auge / Drache"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fabelwesen / Monster",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Auge",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Drache",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "114": {
+    "titleMotif": [
+      "Tod / Grab",
+      "Gebäude / Raum"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tod / Grab",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "115": {
+    "titleMotif": [
+      "Fahrzeug / Reise"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fahrzeug / Reise",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "116": {
+    "titleMotif": [
+      "Tier"
+    ],
+    "titleObject": [
+      "Cobra"
+    ],
+    "titleWords": 2,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Cobra",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "117": {
+    "titleMotif": [
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "118": {
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": []
+  },
+  "119": {
+    "titleMotif": [
+      "Wertgegenstand / Schatz"
+    ],
+    "titleObject": [
+      "Schlüssel"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Wertgegenstand / Schatz",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Schlüssel",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "120": {
+    "titleMotif": [
+      "Tier"
+    ],
+    "titleObject": [
+      "Skorpion"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Skorpion",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "121": {
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": []
+  },
+  "122": {
+    "titleMotif": [
+      "Geist / Spuk",
+      "Fahrzeug / Reise"
+    ],
+    "titleObject": [
+      "Zug"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Fahrzeug / Reise",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Zug",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "123": {
+    "titleMotif": [
+      "Sport / Spiel"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 1,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Sport / Spiel",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "124": {
+    "titleMotif": [
+      "Geist / Spuk",
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 1,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "125": {
+    "titleMotif": [
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 1,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "126": {
+    "titleMotif": [
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "127": {
+    "titleMotif": [
+      "Kunst / Musik",
+      "Wertgegenstand / Schatz"
+    ],
+    "titleObject": [
+      "Madonna"
+    ],
+    "titleWords": 2,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Kunst / Musik",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Wertgegenstand / Schatz",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Madonna",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "128": {
+    "titleMotif": [
+      "Gebäude / Raum",
+      "Kunst / Musik"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Kunst / Musik",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "129": {
+    "titleMotif": [
+      "Tod / Grab",
+      "Ungewöhnliches Phänomen",
+      "Technik / Kommunikation"
+    ],
+    "titleObject": [
+      "SMS / Grab"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tod / Grab",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Technik / Kommunikation",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "SMS",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Grab",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "130": {
+    "titleMotif": [
+      "Fabelwesen / Monster",
+      "Fluch / Magie"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fabelwesen / Monster",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Fluch / Magie",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "131": {
+    "titleMotif": [
+      "Gebäude / Raum"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "132": {
+    "titleMotif": [
+      "Geist / Spuk",
+      "Technik / Kommunikation"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Technik / Kommunikation",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "133": {
+    "titleMotif": [
+      "Fluch / Magie",
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fluch / Magie",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "134": {
+    "titleMotif": [
+      "Tod / Grab",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tod / Grab",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "135": {
+    "titleMotif": [
+      "Fluch / Magie"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fluch / Magie",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "136": {
+    "titleMotif": [
+      "Ungewöhnliches Phänomen",
+      "Gebäude / Raum"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "138": {
+    "titleMotif": [
+      "Gebäude / Raum"
+    ],
+    "titleObject": [
+      "Treppe"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Treppe",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "139": {
+    "titleMotif": [
+      "Kunst / Musik",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Kunst / Musik",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "140": {
+    "titleMotif": [
+      "Vampir / Untoter",
+      "Gebäude / Raum"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Vampir / Untoter",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "141": {
+    "titleMotif": [
+      "Sport / Spiel"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Sport / Spiel",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "142": {
+    "titleMotif": [
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Eis"
+    ],
+    "titleWords": 2,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Eis",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "143": {
+    "titleMotif": [
+      "Fluch / Magie",
+      "Sport / Spiel"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fluch / Magie",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Sport / Spiel",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "144": {
+    "titleMotif": [
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "145": {
+    "titleMotif": [
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 5,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "146": {
+    "titleMotif": [
+      "Fabelwesen / Monster"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fabelwesen / Monster",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "147": {
+    "titleMotif": [
+      "Gebäude / Raum"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "148": {
+    "titleMotif": [
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "149": {
+    "titleMotif": [
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "150": {
+    "titleMotif": [
+      "Geist / Spuk",
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 1,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "151": {
+    "titleMotif": [
+      "Ungewöhnliches Phänomen",
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 2,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "152": {
+    "titleMotif": [
+      "Sport / Spiel"
+    ],
+    "titleObject": [
+      "Skateboard"
+    ],
+    "titleWords": 1,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Sport / Spiel",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Skateboard",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "153": {
+    "titleMotif": [
+      "Geist / Spuk",
+      "Sport / Spiel"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Sport / Spiel",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "154": {
+    "titleMotif": [
+      "Fluch / Magie",
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fluch / Magie",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "155": {
+    "titleMotif": [
+      "Tod / Grab",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 5,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tod / Grab",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "156": {
+    "titleMotif": [
+      "Fabelwesen / Monster"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fabelwesen / Monster",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "157": {
+    "titleMotif": [
+      "Tier"
+    ],
+    "titleObject": [
+      "Schlangen"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Schlange",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "158": {
+    "titleMotif": [
+      "Geist / Spuk"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "159": {
+    "titleMotif": [
+      "Tier"
+    ],
+    "titleObject": [
+      "Tiger"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Tiger",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "160": {
+    "titleMotif": [
+      "Technik / Kommunikation"
+    ],
+    "titleObject": [
+      "Botschaften"
+    ],
+    "titleWords": 2,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Technik / Kommunikation",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Botschaften",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "161": {
+    "titleMotif": [
+      "Ungewöhnliches Phänomen",
+      "Kunst / Musik"
+    ],
+    "titleObject": [
+      "Bilder"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Kunst / Musik",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Bilder",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "162": {
+    "titleMotif": [
+      "Ungewöhnliches Phänomen",
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "164": {
+    "titleMotif": [
+      "Sport / Spiel"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 1,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Sport / Spiel",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "165": {
+    "titleMotif": [
+      "Fabelwesen / Monster"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fabelwesen / Monster",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "166": {
+    "titleMotif": [
+      "Gebäude / Raum"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "167": {
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": []
+  },
+  "168": {
+    "titleMotif": [
+      "Technik / Kommunikation",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "GPS"
+    ],
+    "titleWords": 1,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Technik / Kommunikation",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "GPS",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "169": {
+    "titleMotif": [
+      "Sport / Spiel",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Sport / Spiel",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "170": {
+    "titleMotif": [
+      "Gebäude / Raum"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "171": {
+    "titleMotif": [
+      "Geist / Spuk",
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 6,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "172": {
+    "titleMotif": [
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "173": {
+    "titleMotif": [
+      "Fluch / Magie"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fluch / Magie",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "174": {
+    "titleMotif": [
+      "Tod / Grab"
+    ],
+    "titleObject": [
+      "Tuch"
+    ],
+    "titleWords": 5,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tod / Grab",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Tuch",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "175": {
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 1,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": []
+  },
+  "176": {
+    "titleMotif": [
+      "Sport / Spiel"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Sport / Spiel",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "177": {
+    "titleMotif": [
+      "Geist / Spuk",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "178": {
+    "titleMotif": [
+      "Tier"
+    ],
+    "titleObject": [
+      "Federn"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Federn",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "179": {
+    "titleMotif": [
+      "Tod / Grab",
+      "Vampir / Untoter"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tod / Grab",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Vampir / Untoter",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "180": {
+    "titleMotif": [
+      "Ungewöhnliches Phänomen"
+    ],
+    "titleObject": [
+      "Puppen"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Puppen",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "181": {
+    "titleMotif": [
+      "Fluch / Magie",
+      "Gebäude / Raum",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fluch / Magie",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "182": {
+    "titleMotif": [
+      "Tod / Grab",
+      "Gebäude / Raum",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tod / Grab",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "183": {
+    "titleMotif": [
+      "Kunst / Musik"
+    ],
+    "titleObject": [
+      "Song"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Kunst / Musik",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Song",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "184": {
+    "titleMotif": [
+      "Fluch / Magie",
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fluch / Magie",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "185": {
+    "titleMotif": [
+      "Ungewöhnliches Phänomen",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 5,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "186": {
+    "titleMotif": [
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "187": {
+    "titleMotif": [
+      "Wertgegenstand / Schatz"
+    ],
+    "titleObject": [
+      "Amulett"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Wertgegenstand / Schatz",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Amulett",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "188": {
+    "titleMotif": [
+      "Geist / Spuk",
+      "Technik / Kommunikation"
+    ],
+    "titleObject": [
+      "Signale"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Technik / Kommunikation",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Signale",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "189": {
+    "titleMotif": [
+      "Ungewöhnliches Phänomen",
+      "Fahrzeug / Reise",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Fahrzeug / Reise",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "191": {
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": []
+  },
+  "192": {
+    "titleMotif": [
+      "Fabelwesen / Monster"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fabelwesen / Monster",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "193": {
+    "titleMotif": [
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "194": {
+    "titleMotif": [
+      "Ungewöhnliches Phänomen",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "196": {
+    "titleMotif": [
+      "Kunst / Musik",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Kunst / Musik",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "198": {
+    "titleMotif": [
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "199": {
+    "titleMotif": [
+      "Fabelwesen / Monster"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fabelwesen / Monster",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "200": {
+    "titleMotif": [
+      "Ungewöhnliches Phänomen",
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Auge"
+    ],
+    "titleWords": 2,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Auge",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "201": {
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 1,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": []
+  },
+  "202": {
+    "titleMotif": [
+      "Tod / Grab"
+    ],
+    "titleObject": [
+      "Grab"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tod / Grab",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Grab",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "203": {
+    "titleMotif": [
+      "Natur / Landschaft",
+      "Fahrzeug / Reise"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Fahrzeug / Reise",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "204": {
+    "titleMotif": [
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "205": {
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": []
+  },
+  "206": {
+    "titleMotif": [
+      "Tier",
+      "Fabelwesen / Monster"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Fabelwesen / Monster",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "207": {
+    "titleMotif": [
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "208": {
+    "titleMotif": [
+      "Wertgegenstand / Schatz"
+    ],
+    "titleObject": [
+      "Kelch"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Wertgegenstand / Schatz",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Kelch",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "209": {
+    "titleMotif": [
+      "Fabelwesen / Monster"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fabelwesen / Monster",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "211": {
+    "titleMotif": [
+      "Wertgegenstand / Schatz",
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Wertgegenstand / Schatz",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "212": {
+    "titleMotif": [
+      "Tier"
+    ],
+    "titleObject": [
+      "Leopard"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Leopard",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "213": {
+    "titleMotif": [
+      "Fabelwesen / Monster",
+      "Fluch / Magie"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fabelwesen / Monster",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Fluch / Magie",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "214": {
+    "titleMotif": [
+      "Geist / Spuk",
+      "Gebäude / Raum"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "215": {
+    "titleMotif": [
+      "Ungewöhnliches Phänomen"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "216": {
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": []
+  },
+  "217": {
+    "titleMotif": [
+      "Wertgegenstand / Schatz"
+    ],
+    "titleObject": [
+      "Kristallschädel"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Wertgegenstand / Schatz",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Kristallschädel",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "218": {
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": []
+  },
+  "219": {
+    "titleMotif": [
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "220": {
+    "titleMotif": [
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "221": {
+    "titleMotif": [
+      "Fluch / Magie"
+    ],
+    "titleObject": [
+      "Manuskript"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fluch / Magie",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Manuskript",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "222": {
+    "titleMotif": [
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "223": {
+    "titleMotif": [
+      "Tod / Grab"
+    ],
+    "titleObject": [
+      "Knochen"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tod / Grab",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Knochen",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "224": {
+    "titleMotif": [
+      "Fahrzeug / Reise"
+    ],
+    "titleObject": [
+      "Yacht"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Fahrzeug / Reise",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Jacht",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "225": {
+    "titleMotif": [
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "226": {
+    "titleMotif": [
+      "Tod / Grab"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tod / Grab",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "227": {
+    "titleMotif": [
+      "Kunst / Musik"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Kunst / Musik",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "228": {
+    "titleMotif": [
+      "Tier"
+    ],
+    "titleObject": [
+      "Krähen"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Krähe",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "229": {
+    "titleMotif": [
+      "Kunst / Musik"
+    ],
+    "titleObject": [
+      "Drehbuch"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Kunst / Musik",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Drehbuch",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "230": {
+    "titleMotif": [
+      "Tod / Grab"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tod / Grab",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "231": {
+    "titleMotif": [
+      "Tier"
+    ],
+    "titleObject": [
+      "Schakal"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Schakal",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "232": {
+    "titleMotif": [
+      "Gebäude / Raum",
+      "Wertgegenstand / Schatz"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Wertgegenstand / Schatz",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "233": {
+    "titleMotif": [
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "234": {
+    "titleMotif": [
+      "Ungewöhnliches Phänomen",
+      "Gebäude / Raum",
+      "Wertgegenstand / Schatz"
+    ],
+    "titleObject": [
+      "Tresor"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Ungewöhnliches Phänomen",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Wertgegenstand / Schatz",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Tresor",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "235": {
+    "titleMotif": [
+      "Kunst / Musik",
+      "Technik / Kommunikation"
+    ],
+    "titleObject": [
+      "Fantasmofon"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Kunst / Musik",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Technik / Kommunikation",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Fantasmofon",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "236": {
+    "titleMotif": [
+      "Tier"
+    ],
+    "titleObject": [
+      "Barrakuda"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Barrakuda",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "237": {
+    "titleMotif": [
+      "Tier"
+    ],
+    "titleObject": [
+      "Büffel"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tier",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Büffel",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "238": {
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 2,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": []
+  },
+  "239": {
+    "titleMotif": [
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Palmen"
+    ],
+    "titleWords": 5,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Palmen",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "240": {
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Rose"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Rose",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "241": {
+    "titleMotif": [
+      "Mensch / Rolle"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Mensch / Rolle",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "242": {
+    "titleMotif": [
+      "Keines der erfassten Motivfelder"
+    ],
+    "titleObject": [
+      "Auge"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Auge",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "243": {
+    "titleMotif": [
+      "Sport / Spiel"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 1,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Sport / Spiel",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "244": {
+    "titleMotif": [
+      "Tod / Grab",
+      "Kunst / Musik"
+    ],
+    "titleObject": [
+      "Knochenflöte"
+    ],
+    "titleWords": 4,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Tod / Grab",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Kunst / Musik",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Knochenflöte",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "245": {
+    "titleMotif": [
+      "Natur / Landschaft"
+    ],
+    "titleObject": [
+      "Mond"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Natur / Landschaft",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Mond",
+        "origins": [
+          "Titel"
+        ]
+      }
+    ]
+  },
+  "246": {
+    "titleMotif": [
+      "Geist / Spuk",
+      "Gebäude / Raum",
+      "Kunst / Musik"
+    ],
+    "titleObject": [
+      "Kein erfasstes konkretes Motivwort"
+    ],
+    "titleWords": 3,
+    "titleEvidence": "Folgentitel im vorhandenen DreiMetadaten-Katalog; redaktionelle Titelanalyse, keine Handlungsaussage.",
+    "storyElements": [
+      {
+        "label": "Geist / Spuk",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Gebäude / Raum",
+        "origins": [
+          "Titel"
+        ]
+      },
+      {
+        "label": "Kunst / Musik",
+        "origins": [
+          "Titel"
+        ]
+      }
     ]
   }
 }
